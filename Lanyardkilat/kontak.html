@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak Kami - Lanyardkilat</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-red: #e62129;
+            --whatsapp-green: #25d366;
+            --text-dark: #1a1a1a;
+            --text-gray: #4a4a4a;
+            --bg-light: #f9f9f9;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Poppins', sans-serif; background-color: #ffffff; color: var(--text-dark); line-height: 1.6; }
+
+        /* Navigation */
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 8%; background: #fff; border-bottom: 1px solid #f0f0f0; position: sticky; top: 0; z-index: 1000; }
+        .logo { font-size: 24px; font-weight: 800; color: var(--primary-red); text-decoration: none; }
+        .nav-links { display: flex; list-style: none; gap: 30px; }
+        .nav-links a { text-decoration: none; color: var(--text-dark); font-weight: 500; font-size: 15px; }
+        .nav-links a.active { color: var(--primary-red); }
+
+        /* Contact Header */
+        .contact-header { text-align: center; padding: 60px 5% 40px; background: var(--bg-light); }
+        .contact-header h1 { font-size: 36px; font-weight: 700; margin-bottom: 10px; }
+
+        /* Contact Content */
+        .contact-container { max-width: 1200px; margin: 40px auto; padding: 0 5%; display: flex; flex-wrap: wrap; gap: 50px; }
+        
+        /* Contact Form */
+        .contact-form { flex: 1.5; min-width: 350px; background: #fff; padding: 30px; border-radius: 15px; box-shadow: 0 10px 40px rgba(0,0,0,0.05); }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; font-weight: 600; margin-bottom: 8px; font-size: 14px; }
+        .form-group input, .form-group textarea { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-family: 'Poppins', sans-serif; }
+        .btn-submit { background: var(--primary-red); color: white; border: none; padding: 15px 30px; border-radius: 8px; font-weight: 600; cursor: pointer; transition: 0.3s; width: 100%; }
+        .btn-submit:hover { background: #c41a21; }
+
+        /* Contact Info */
+        .contact-info { flex: 1; min-width: 300px; }
+        .info-item { margin-bottom: 30px; }
+        .info-item h3 { font-size: 18px; margin-bottom: 10px; color: var(--primary-red); }
+        .info-item p { color: var(--text-gray); font-size: 15px; }
+
+        /* Map Placeholder */
+        .map-box { width: 100%; height: 250px; background: #eee; border-radius: 12px; margin-top: 20px; overflow: hidden; }
+
+        /* Footer (Reuse Style) */
+        /* Styling Footer Utama */
+.main-footer {
+    background-color: #1a1a1a; /* Warna gelap agar elegan */
+    color: #ffffff;
+    padding: 60px 0 20px 0;
+    margin-top: 80px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 5%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: space-between;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffffff;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.footer-logo span {
+    color: var(--primary-red); /* Warna merah branding */
+}
+
+.footer-column p {
+    font-size: 14px;
+    color: #b0b0b0;
+    line-height: 1.8;
+}
+
+.footer-column h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.footer-column h4::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 40px;
+    height: 2px;
+    background-color: var(--primary-red);
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 12px;
+}
+
+.footer-column ul li a {
+    color: #b0b0b0;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #ffffff;
+    padding-left: 5px;
+}
+
+/* Bagian Bawah Footer */
+.footer-bottom {
+    text-align: center;
+    margin-top: 60px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    color: #777;
+}
+
+/* Responsif untuk HP */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-column h4::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+    /* Styling Utama Navbar */
+.navbar {
+    background-color: #ffffff;
+    padding: 15px 0;
+    border-bottom: 1px solid #f0f0f0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo Lanyardkilat. */
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: #1a1a1a;
+    text-decoration: none;
+    letter-spacing: -0.5px;
+}
+
+.logo span {
+    color: #e62129; /* Warna merah khas Lanyardkilat */
+}
+
+/* Link Navigasi */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #1a1a1a;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+/* Efek Hover & Menu Aktif */
+.nav-links a:hover, 
+.nav-links a.active {
+    color: #e62129;
+}
+
+/* Responsif untuk Smartphone */
+@media (max-width: 768px) {
+    .nav-container {
+        padding: 0 20px;
+    }
+    
+    .nav-links {
+        display: none; /* Sembunyikan menu di HP, bisa dikembangkan dengan menu toggle */
+    }
+}
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">Lanyard<span>kilat.</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="lanyard.html">Lanyard</a></li>
+            <li><a href="id-card.html">ID Card</a></li>
+            <li><a href="wristband.html">Wristband</a></li>
+            <li><a href="kontak.html" class="active">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <div class="contact-header">
+    <h1>Hubungi Kami</h1>
+    <p>Butuh informasi seputar cetak lanyard, ID card, tali lanyard custom, atau ingin konsultasi desain dan pemesanan? Tim LanyardKilat siap membantu Anda dengan respon cepat dan solusi terbaik.</p>
+</div>
+
+<div class="contact-container">
+    <div class="contact-info">
+        <div class="info-card-wrap">
+            <div class="info-item-box">
+                <span class="icon">✉️</span>
+                <div>
+                    <h4>Email</h4>
+                    <p>contact@lanyardkilat.com</p>
+                </div>
+            </div>
+
+            <div class="info-item-box">
+                <span class="icon">📞</span>
+                <div>
+                    <h4>Telepon</h4>
+                    <p>+62-813-1650-9191</p>
+                </div>
+            </div>
+
+            <div class="info-item-box">
+                <span class="icon">💬</span>
+                <div>
+                    <h4>WhatsApp</h4>
+                    <p>6281316509191</p>
+                </div>
+            </div>
+
+            <div class="info-item-box">
+                <span class="icon">📍</span>
+                <div>
+                    <h4>Alamat</h4>
+                    <p>Jl. Cifor Batuhulung No.Rt.03/02, Balumbangjaya, Kec. Bogor Bar., Kota Bogor, Jawa Barat 16116</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="contact-map">
+        <div class="map-container">
+            <h3>📍 Lokasi Kami</h3>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3963.582833324637!2d106.7441162!3d-6.5742138!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69c50009695427%3A0xc6679549f3e09849!2sKampung%20batu%20hulung!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid" 
+                width="100%" height="450" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+    </div>
+</div>
+
+    <footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-column">
+            <a href="index.html" class="footer-logo">Lanyard<span>kilat.</span></a>
+            <p>Vendor spesialis cetak Lanyard, ID Card, dan Wristband berkualitas tinggi dengan pengerjaan kilat untuk kebutuhan kantor dan event Anda.</p>
+        </div>
+
+        <div class="footer-column">
+            <h4>Produk Kami</h4>
+            <ul>
+                <li><a href="lanyard.html">Cetak Lanyard</a></li>
+                <li><a href="id-card.html">Cetak ID Card</a></li>
+                <li><a href="wristband.html">Cetak Wristband</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Hubungi Kami</h4>
+           <p>📍 Jl. Cifor Batuhulung No.Rt.03/02, Balungbangjaya, Kec. Bogor Bar., Kota Bogor, Jawa Barat 16116</p>
+            <p>📞 WhatsApp: +62 813-1650-9191</p>
+            <p>✉️ Email: contact@lanyardkilat.com</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Lanyardkilat. Semua Hak Dilindungi.</p>
+    </div>
+</footer>
+
+</body>
+</html>
